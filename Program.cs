@@ -11,7 +11,6 @@ for (int i = 0; i <= 4; i++)
     int D = Convert.ToInt32(Console.ReadLine());
     Console.WriteLine("Введите зарплату:");
     int E = Convert.ToInt32(Console.ReadLine());
-    Console.WriteLine(" ");
     arr[i] = new Person(A, B, C, D, E);
 }
 one(arr);
@@ -55,4 +54,5 @@ class Person
         year = YEAR;
         sal = SALARY;
     }
+
 }
